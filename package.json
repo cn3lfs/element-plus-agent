@@ -1,0 +1,67 @@
+{
+  "name": "element-plus-agent",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Element Plus field, dialog and action adapters for Vue agents.",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs",
+      "default": "./dist/index.mjs"
+    },
+    "./components": {
+      "types": "./dist/components/index.d.mts",
+      "import": "./dist/components/index.mjs",
+      "default": "./dist/components/index.mjs"
+    }
+  },
+  "scripts": {
+    "build": "unbuild",
+    "prepare": "unbuild",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "agent-protocol": "github:cn3lfs/agent-protocol#main",
+    "vue-agent": "github:cn3lfs/vue-agent#main"
+  },
+  "peerDependencies": {
+    "element-plus": "^2.14.0",
+    "vue": "^3.5.0"
+  },
+  "license": "MIT",
+  "author": "cn3lfs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cn3lfs/element-plus-agent.git"
+  },
+  "homepage": "https://github.com/cn3lfs/element-plus-agent#readme",
+  "bugs": {
+    "url": "https://github.com/cn3lfs/element-plus-agent/issues"
+  },
+  "keywords": [
+    "ai-agents",
+    "typescript",
+    "vue",
+    "element-plus"
+  ],
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "unbuild": "^3.3.1",
+    "vitest": "^3.2.4",
+    "@types/node": "^22.13.1",
+    "vue": "^3.5.47",
+    "@vue/test-utils": "^2.4.6",
+    "happy-dom": "^16.8.1",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vue-tsc": "^2.2.8",
+    "element-plus": "^2.14.9"
+  }
+}
